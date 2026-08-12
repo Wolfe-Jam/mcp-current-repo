@@ -1,5 +1,7 @@
 # mcp-current-repo
 
+> **⚠️ Superseded.** [SEP-2577](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2577) deprecated MCP Roots — the mechanism this repo uses to carry project identity — citing vague semantics and overlap with tool parameters and server configuration. The successor is **[mcp-project-context](https://github.com/Wolfe-Jam/mcp-project-context)**, which carries the same identity through tool-parameter injection instead (the surface the SEP itself named as the alternative). Kept here as a record of the Roots-based approach and why it didn't hold up.
+
 **Give an MCP server "current-project" focus** — so it stops doing the *"list every repo and guess"* dance — **without giving it filesystem access.**
 
 The host already knows what project you're in. The protocol can carry that. The server never needs to touch your disk.
